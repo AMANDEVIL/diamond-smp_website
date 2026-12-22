@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join DIAMOND SMP — a Minecraft community for Java and Bedrock players.">
+  <title>DIAMOND SMP | Minecraft Network</title>
+  <style>
+    :root{--bg:#080d20;--panel:#101a38;--panel2:#14244b;--cyan:#53e7ff;--blue:#438bff;--purple:#a56bff;--text:#f4f7ff;--muted:#a9b7d7;--line:rgba(133,173,255,.18)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:radial-gradient(ellipse at 12% 8%,rgba(62,108,255,.22),transparent 34%),radial-gradient(ellipse at 88% 20%,rgba(157,74,255,.19),transparent 32%),var(--bg);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,13,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:950;letter-spacing:1.4px;font-size:1.15rem}.brand span{color:var(--cyan)}
+    .links{display:flex;gap:22px;align-items:center;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 18px;font-weight:800;color:#071225;background:linear-gradient(110deg,var(--cyan),#7c9dff 55%,#c18aff);box-shadow:0 8px 28px rgba(74,142,255,.22);cursor:pointer}
+    .btn.secondary{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .hero{padding:94px 0 72px;text-align:center;position:relative;overflow:hidden}
+    .eyebrow{display:inline-block;padding:6px 12px;border:1px solid rgba(83,231,255,.28);border-radius:99px;color:var(--cyan);background:rgba(83,231,255,.07);font-size:.78rem;font-weight:800;letter-spacing:1.6px}
+    h1{font-size:clamp(3rem,8vw,6.2rem);line-height:.98;margin:22px 0 18px;letter-spacing:-3px;font-weight:1000}
+    h1 span{background:linear-gradient(100deg,#fff 5%,var(--cyan) 42%,#9d80ff 85%);background-clip:text;color:transparent}
+    .hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .cube{font-size:4rem;filter:drop-shadow(0 0 24px rgba(83,231,255,.6));margin-bottom:8px}
+    section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}
+    .section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,rgba(24,39,81,.9),rgba(13,22,49,.94));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 16px 50px rgba(0,0,0,.15)}
+    .card h3{margin:5px 0 8px}.card p,.card li{color:var(--muted)}
+    .icon{font-size:1.8rem}.tag{display:inline-block;font-size:.72rem;color:var(--cyan);background:rgba(83,231,255,.09);border:1px solid rgba(83,231,255,.18);padding:4px 9px;border-radius:99px;font-weight:800}
+    .serverbox{max-width:760px;margin:auto;text-align:center;background:linear-gradient(120deg,rgba(44,103,220,.2),rgba(141,75,255,.18));border:1px solid rgba(105,169,255,.28);border-radius:22px;padding:28px}
+    .ip{font-size:clamp(1.05rem,3vw,1.65rem);font-weight:900;letter-spacing:.5px;overflow-wrap:anywhere;margin:12px 0 18px}
+    .small{font-size:.86rem;color:var(--muted)}.rank{position:relative;overflow:hidden}.rank:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--cyan),var(--purple))}
+    .rank ul{padding-left:20px}.rank .label{font-size:.78rem;color:var(--cyan);font-weight:900;letter-spacing:1px}
+    .steps{counter-reset:step}.step{display:flex;gap:14px;align-items:flex-start}.num{flex:0 0 34px;height:34px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--purple));font-weight:900}
+    .step p{margin:3px 0 0;color:var(--muted)}
+    .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.rule{padding:15px 17px;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:13px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .notice{font-size:.83rem;color:#c5d1ed;margin-top:15px}
+    @media(max-width:760px){.links{display:none}.grid{grid-template-columns:1fr}.hero{padding:72px 0 55px}.rules{grid-template-columns:1fr}section{padding:44px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">💎 DIAMOND<span>SMP</span></a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#join">How to Join</a><a href="#ranks">Ranks</a><a href="#rules">Rules</a><a href="#community">Community</a>
+    </nav>
+    <a class="btn" href="#join">PLAY NOW</a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div class="cube">💎</div>
+      <div class="eyebrow">YOUR NEXT MINECRAFT ADVENTURE</div>
+      <h1>WELCOME TO<br><span>DIAMOND SMP</span></h1>
+      <p>Build your world, team up with friends, explore new places and make your mark. The adventure is waiting for you.</p>
+      <div class="actions">
+        <a class="btn" href="#join">⛏ Join the Server</a>
+        <a class="btn secondary" href="https://discord.gg/BEDMejubJ" target="_blank" rel="noopener">Join Discord ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>One community. <span style="color:var(--cyan)">Two editions.</span></h2><p>Bring your friends and start your journey together.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">⚔️</div><h3>Survive & Thrive</h3><p>Gather resources, explore the world and build your own base.</p></article>
+        <article class="card"><div class="icon">🤝</div><h3>Play Together</h3><p>Meet other players, make teams and create your own SMP stories.</p></article>
+        <article class="card"><div class="icon">🌌</div><h3>Your Adventure</h3><p>Discover what the server has to offer and become part of the community.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head"><h2>Ready to <span style="color:var(--cyan)">join?</span></h2><p>Use the server details below to connect.</p></div>
+      <div class="serverbox">
+        <span class="tag">JAVA + BEDROCK</span>
+        <div class="ip" id="serverIP">server.hoster24.org:24912</div>
+        <button class="btn" id="copyBtn" type="button">📋 Copy Server Address</button>
+        <p class="notice" id="copyNote" aria-live="polite">Use the address above when adding the server.</p>
+        <p class="small">Java Edition: enter the server address in Multiplayer → Add Server.</p>
+        <p class="small">Bedrock Edition: add a server using the address and port configured for Bedrock on your host. If your host uses a separate Bedrock port, enter that port.</p>
+      </div>
+      <div class="grid" style="margin-top:18px">
+        <article class="card steps"><div class="step"><span class="num">1</span><div><h3>Open Minecraft</h3><p>Launch Java or Bedrock Edition.</p></div></div></article>
+        <article class="card steps"><div class="step"><span class="num">2</span><div><h3>Add the server</h3><p>Enter the server address in the multiplayer or server list screen.</p></div></div></article>
+        <article class="card steps"><div class="step"><span class="num">3</span><div><h3>Start playing</h3><p>Join DIAMOND SMP and enjoy the adventure.</p></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranks">
+    <div class="wrap">
+      <div class="section-head"><h2>Choose your <span style="color:var(--purple)">rank</span></h2><p>Rank showcase — add your exact perks and prices before publishing.</p></div>
+      <div class="grid">
+        <article class="card rank"><div class="label">01 · SUPPORTER</div><h3>💠 VIP</h3><p>A great way to support the server.</p><ul><li>Add your VIP perks here</li><li>Add your kit details here</li></ul></article>
+        <article class="card rank"><div class="label">02 · ELITE</div><h3>🔷 MVP</h3><p>For players who want extra perks.</p><ul><li>Add your MVP perks here</li><li>Add your kit details here</li></ul></article>
+        <article class="card rank"><div class="label">03 · LEGENDARY</div><h3>👑 LEGEND</h3><p>Show off your top server rank.</p><ul><li>Add your LEGEND perks here</li><li>Add your kit details here</li></ul></article>
+      </div>
+      <p class="small" style="text-align:center;margin-top:15px">No purchases are available on this demo page. Add your official store link and confirmed rank details when ready.</p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head"><h2>Server <span style="color:var(--cyan)">rules</span></h2><p>Keep the community friendly and fun for everyone.</p></div>
+      <div class="rules">
+        <div class="rule">🤝 Respect other players. No harassment or hate speech.</div>
+        <div class="rule">🚫 No cheating, hacked clients or unfair exploits.</div>
+        <div class="rule">🧱 Do not grief or steal from other players.</div>
+        <div class="rule">💬 Keep chat appropriate and avoid spam.</div>
+        <div class="rule">🛡️ Respect staff decisions and server instructions.</div>
+        <div class="rule">📢 Follow any additional rules shared in Discord.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="serverbox">
+        <div class="cube" style="font-size:2.7rem">💬</div>
+        <h2>Stay connected</h2>
+        <p class="small">Get community updates, meet other players and find help on Discord.</p>
+        <a class="btn" href="https://discord.gg/BEDMejubJ" target="_blank" rel="noopener">Join DIAMOND SMP Discord ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>💎 DIAMOND SMP</strong><br>Made for the community.</div><div>Not an official Minecraft or Mojang website. Minecraft is a trademark of Microsoft/Mojang.</div></div></footer>
+<script>
+  const copyBtn = document.getElementById('copyBtn');
+  const copyNote = document.getElementById('copyNote');
+  copyBtn.addEventListener('click', async () => {
+    const address = document.getElementById('serverIP').textContent.trim();
+    try {
+      await navigator.clipboard.writeText(address);
+      copyNote.textContent = 'Copied! Paste the address into Minecraft.';
+    } catch (e) {
+      copyNote.textContent = 'Copy this address manually: ' + address;
+    }
+  });
+</script>
+</body>
+</html>
